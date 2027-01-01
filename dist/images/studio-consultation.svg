@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none" role="img" aria-label="Editorial illustration of a quiet consultation corner with a curved warm-blue armchair, terracotta side table, and soft morning window light">
+  <defs>
+    <linearGradient id="cWall" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF6EF"/>
+      <stop offset="100%" stop-color="#E9DCCA"/>
+    </linearGradient>
+    <linearGradient id="cFloor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#DCC7AC"/>
+      <stop offset="100%" stop-color="#C6A784"/>
+    </linearGradient>
+    <linearGradient id="chairG" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#436D88"/>
+      <stop offset="100%" stop-color="#28485E"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="440" fill="url(#cWall)"/>
+  <rect y="440" width="800" height="160" fill="url(#cFloor)"/>
+  <line x1="0" y1="440" x2="800" y2="440" stroke="#C2AC92" stroke-width="2"/>
+
+  <!-- Arched Wall Niche -->
+  <path d="M220 440V195C220 98 298 20 395 20C492 20 570 98 570 195V440H220Z" fill="#EFE4D6"/>
+  <path d="M250 440V205C250 125 315 60 395 60C475 60 540 125 540 205V440" fill="none" stroke="#E0D0BA" stroke-width="2"/>
+
+  <!-- Warm Minimalist Sconce Light -->
+  <circle cx="395" cy="140" r="46" fill="#FFF7E8" opacity="0.55"/>
+  <circle cx="395" cy="140" r="18" fill="#FAF2E4" stroke="#D5B895" stroke-width="2"/>
+
+  <!-- Curved Warm-Blue Armchair -->
+  <g transform="translate(215, 255)">
+    <ellipse cx="140" cy="260" rx="135" ry="18" fill="#A98B6E" opacity="0.32"/>
+    <path d="M18 110C18 48 68 8 140 8C212 8 262 48 262 110V172C262 202 238 224 208 224H72C42 224 18 202 18 172V110Z" fill="url(#chairG)"/>
+    <!-- Seat Cushion -->
+    <rect x="44" y="138" width="192" height="54" rx="22" fill="#4C7894" opacity="0.88"/>
+    <!-- Oat Throw Pillow -->
+    <rect x="64" y="76" width="84" height="72" rx="18" fill="#F4EBE0" transform="rotate(-10 64 76)"/>
+    <!-- Timber Legs -->
+    <line x1="68" y1="220" x2="56" y2="258" stroke="#7B5D45" stroke-width="9" stroke-linecap="round"/>
+    <line x1="212" y1="220" x2="224" y2="258" stroke="#7B5D45" stroke-width="9" stroke-linecap="round"/>
+  </g>
+
+  <!-- Terracotta Side Table with Ceramic Carafe -->
+  <g transform="translate(525, 365)">
+    <ellipse cx="75" cy="150" rx="76" ry="12" fill="#A98B6E" opacity="0.3"/>
+    <rect x="12" y="18" width="126" height="16" rx="8" fill="#C46E50"/>
+    <path d="M40 34H110L98 148H52L40 34Z" fill="#B25C40"/>
+    <!-- Ceramic Vase + Eucalyptus -->
+    <path d="M56 -28C56 -40 94 -40 94 -28L102 18H48L56 -28Z" fill="#FAF7F2" stroke="#D5C6B2" stroke-width="1.5"/>
+    <path d="M75 -36C70 -80 56 -112 42 -136M75 -36C84 -85 96 -112 110 -128" stroke="#53716A" stroke-width="2.5" stroke-linecap="round"/>
+    <g fill="#6D8C85">
+      <circle cx="52" cy="-98" r="9"/><circle cx="40" cy="-120" r="8"/><circle cx="62" cy="-76" r="8"/>
+      <circle cx="94" cy="-94" r="9"/><circle cx="108" cy="-118" r="7.5"/><circle cx="84" cy="-72" r="8"/>
+    </g>
+  </g>
+</svg>

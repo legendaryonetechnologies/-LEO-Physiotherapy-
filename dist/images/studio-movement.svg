@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none" role="img" aria-label="Editorial illustration of an open sunlit movement studio bay with a slate-blue timber bench, cork rollers, and a balance board">
+  <defs>
+    <linearGradient id="bWall" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7F1E7"/>
+      <stop offset="100%" stop-color="#E6D7C2"/>
+    </linearGradient>
+    <linearGradient id="bFloor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#DFCCB3"/>
+      <stop offset="100%" stop-color="#C8AA87"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="430" fill="url(#bWall)"/>
+  <rect y="430" width="800" height="170" fill="url(#bFloor)"/>
+  <line x1="0" y1="430" x2="800" y2="430" stroke="#C1AB91" stroke-width="2"/>
+
+  <!-- Tall Window Light -->
+  <rect x="490" y="65" width="225" height="310" rx="112.5" fill="#DCE8EE"/>
+  <path d="M490 220H715M602.5 65V375" stroke="#FAF7F2" stroke-width="8"/>
+  <!-- Soft floor light cast -->
+  <polygon points="490,430 715,430 610,590 310,590" fill="#FFFDF8" opacity="0.42"/>
+
+  <!-- Slate-Blue Wooden Bench -->
+  <g transform="translate(88, 345)">
+    <ellipse cx="170" cy="148" rx="175" ry="14" fill="#A98B6E" opacity="0.28"/>
+    <rect x="0" y="18" width="340" height="24" rx="10" fill="#3A627C"/>
+    <rect x="28" y="42" width="16" height="104" rx="6" fill="#BA926C"/>
+    <rect x="296" y="42" width="16" height="104" rx="6" fill="#BA926C"/>
+    <!-- Folded Oat Towel on Bench -->
+    <rect x="40" y="-4" width="96" height="22" rx="8" fill="#FAF7F2" stroke="#D7C7B2" stroke-width="1.5"/>
+    <rect x="46" y="4" width="84" height="5" rx="2.5" fill="#E6DCCB"/>
+  </g>
+
+  <!-- Cork Foam Roller -->
+  <g transform="translate(465, 455)">
+    <ellipse cx="75" cy="54" rx="82" ry="10" fill="#A98B6E" opacity="0.28"/>
+    <rect x="0" y="0" width="142" height="52" rx="26" fill="#C9A075"/>
+    <ellipse cx="116" cy="26" rx="24" ry="25" fill="#B68B5F"/>
+    <ellipse cx="116" cy="26" rx="10" ry="11" fill="#8C6743" opacity="0.6"/>
+  </g>
+
+  <!-- Leaning Wooden Balance Board -->
+  <g transform="translate(150, 120)">
+    <rect x="0" y="0" width="210" height="150" rx="14" fill="#FAF7F2" stroke="#D4C2AB" stroke-width="3"/>
+    <path d="M35 110C65 40 145 40 175 110" stroke="#B86245" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="105" cy="76" r="14" fill="#3A627C" opacity="0.88"/>
+  </g>
+
+  <!-- Small Terracotta Pot on Windowsill -->
+  <g transform="translate(570, 326)">
+    <path d="M0 16H48L42 50H6L0 16Z" fill="#C26E51"/>
+    <path d="M24 16C18 -6 4 -14 -4 -22M24 16C34 -10 46 -18 54 -26" stroke="#53716A" stroke-width="2.5" stroke-linecap="round"/>
+    <ellipse cx="10" cy="-4" rx="10" ry="5" fill="#6E8E87" transform="rotate(-32 10 -4)"/>
+    <ellipse cx="38" cy="-6" rx="10" ry="5" fill="#6E8E87" transform="rotate(32 38 -6)"/>
+  </g>
+</svg>
